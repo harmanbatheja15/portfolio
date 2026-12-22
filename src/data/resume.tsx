@@ -11,7 +11,7 @@ export const DATA = {
 	tagline: 'Open to opportunities',
 	summary:
 		// 'Full Stack Developer proficient in React, Node.js, and React Native, with hands-on experience building web and mobile applications. Seeking full-time opportunities to further deepen my real-world software development skills.',
-		'Full Stack & Mobile Engineer with 2+ years of experience building production web and mobile applications. Experienced in developing end-to-end product features, scalable backend services, REST APIs, and modern frontend applications. Open to opportunities',
+		'Full Stack & Mobile Engineer with 2+ years of experience building production web and mobile applications. Experienced in developing end-to-end product features, scalable backend services, REST APIs, and modern frontend applications.',
 
 	skills: [
 		'JavaScript',
@@ -82,24 +82,22 @@ export const DATA = {
 
 	work: [
 		{
-			company: 'Interstate',
-			href: 'https://interstate.trade/',
+			company: 'BlinkTrade (Prev Interstate)',
+			href: 'https://blinktrade.ai/',
 			badges: [],
 			location: 'Remote',
 			title: 'Full Stack Engineer',
 			logoUrl:
-				'https://cdn.prod.website-files.com/689ad3276bc428c70432ae22/689ad3276bc428c70432ae83_logo.png',
+				'https://pbs.twimg.com/profile_images/2131912852562939904/2v49qOJ5.jpg',
 			start: 'Oct 2025',
 			end: 'Sep 2026',
 			description: '',
 			point1:
-				'Building a production-grade memecoin trading platform on Solana.',
+				'Built a real-time token trading platform on Solana using React, TypeScript, Node.js and PostgreSQL.',
 			point2:
-				'Developing full-stack features using React, TypeScript, Node.js, and PostgreSQL.',
+				'Implemented wallet authentication and secure transaction signing with Turnkey.',
 			point3:
-				'Implementing turnkey wallet authentication, transaction signing, backend APIs, and real-time trading workflows.',
-			point4:
-				'Designing scalable application architecture focused on performance and reliability.',
+				'Developed backend APIs and real-time trading workflows processing.',
 		},
 		{
 			company: 'Fliq by EthosX (YC S22)',
@@ -115,9 +113,7 @@ export const DATA = {
 			point1:
 				'Built full-stack features for Fliq, a creator-driven prediction markets platform on Aptos.',
 			point2:
-				'Developed frontend interfaces and backend APIs for Operps, a DeFi trading platform',
-			point3:
-				'Collaborated with product and engineering teams to deliver production-ready features.',
+				'Developed frontend interfaces and backend APIs for Operps, a DeFi trading platform.',
 		},
 		{
 			company: '100xDevs',
@@ -131,11 +127,9 @@ export const DATA = {
 			end: 'March 2025',
 			description: '',
 			point1:
-				'Built product features for a mobile learning platform serving thousands of students.',
+				'Shipped features for the 100xDevs mobile learning app usde by thousands of students.',
 			point2:
-				'Revamped the 100xDevs website, improving responsiveness and user experience.',
-			point3:
-				'Worked across frontend and backend to ship production-ready features.',
+				'Rebuilt the 100xDevs website, improving mobile responsiveness and Lighthouse score.',
 		},
 		{
 			company: 'Xyra Labs',
@@ -149,11 +143,9 @@ export const DATA = {
 			end: 'Sep 2024',
 			description: '',
 			point1:
-				'Developed responsive user interfaces using React.js, Next.js, TypeScript, and Tailwind CSS.',
+				'Built responsive interfaces with React, Next.js, TypeScript and Tailwind CSS.',
 			point2:
-				'Optimized frontend performance and resolved production issues to improve application stability.',
-			point3:
-				'Integrated REST APIs and collaborated closely with backend engineers to deliver new features.',
+				'Integrated REST APIs and fixed production performance issues.',
 		},
 		{
 			company: 'Cambridge Innovation Labs',
@@ -167,9 +159,6 @@ export const DATA = {
 			description: '',
 			point1:
 				'Developed frontend and backend features for Platonia, an Innovate UK-supported learning platform.',
-			point2:
-				'Built scalable application features and collaborated in a remote engineering team to deliver production functionality',
-			point3: '',
 		},
 	],
 

@@ -114,6 +114,7 @@ export const DATA = {
 				'Built full-stack features for Fliq, a creator-driven prediction markets platform on Aptos.',
 			point2:
 				'Developed frontend interfaces and backend APIs for Operps, a DeFi trading platform.',
+			point3: ''
 		},
 		{
 			company: '100xDevs',
@@ -130,6 +131,7 @@ export const DATA = {
 				'Shipped features for the 100xDevs mobile learning app usde by thousands of students.',
 			point2:
 				'Rebuilt the 100xDevs website, improving mobile responsiveness and Lighthouse score.',
+			point3: ''
 		},
 		{
 			company: 'Xyra Labs',
@@ -146,6 +148,7 @@ export const DATA = {
 				'Built responsive interfaces with React, Next.js, TypeScript and Tailwind CSS.',
 			point2:
 				'Integrated REST APIs and fixed production performance issues.',
+			point3: ''
 		},
 		{
 			company: 'Cambridge Innovation Labs',
@@ -159,6 +162,8 @@ export const DATA = {
 			description: '',
 			point1:
 				'Developed frontend and backend features for Platonia, an Innovate UK-supported learning platform.',
+			point2: '',
+			point3: ''
 		},
 	],
 
